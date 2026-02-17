@@ -179,16 +179,16 @@ protected void doFilterInternal(HttpServletRequest request, HttpServletResponse 
 * Последний успешный запуск: https://github.com/Djerden/Information-security-lab1/actions/runs/22092014925
   
 Проверка SpotBugs:  
-![Отчет spotBugs](screenshots/spotbugs.jpg)  
+![Отчет spotBugs](screenshots/1.png)  
 
 Проверка Snyk:  
-![Отчет snyk](screenshots/snyk_wf.jpg)  
+![Отчет snyk](screenshots/2.png)  
 
 Артефакты отчетов:  
-![artifacts.png](screenshots/artifacts.png)  
+![artifacts.png](screenshots/3.png)  
 
 Сгенерированный отчет SpotBugs:  
-![img_1.png](spotbugs-report.png)  
+![img_1.png](screenshots/5.png)  
 
 Сгенерированный отчет Snyk:
-![img_2.png](snyk-report.png)
+![img_2.png](screenshots/4.png)
